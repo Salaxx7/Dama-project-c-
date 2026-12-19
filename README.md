@@ -145,4 +145,4 @@ et l'état de couverture se trouvent dans **[`TESTS.md`](TESTS.md)**.
 - Il n'y a pas de bouton **Annuler** dans l'interface : `BoardView.Undo()` existe mais n'est reliée à aucun contrôle (l'annulation est testée seulement au niveau du modèle).
 - Pendant l'animation d'une prise en diagonale, la pièce prise ne disparaît qu'à la fin du coup (`BoardView.OnSegment` ne gère que les segments horizontaux / verticaux). L'état final est correct.
 - La prise est facultative par défaut (`CaptureMandatory = false`) ; pour la rendre obligatoire, modifier l'asset `MoroccanRules`.
-- Le projet n'a qu'une scène (deux joueurs) ; le mode ordinateur s'active depuis l'Inspector, pas depuis un menu.
+- Le projet n'a qu'une scène (deux joueurs) ; pas de  mode ordinateur 
