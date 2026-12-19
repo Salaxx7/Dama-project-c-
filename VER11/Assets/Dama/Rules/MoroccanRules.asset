@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b576b028ae7b12fd83e47112c57914a, type: 3}
+  m_Name: MoroccanRules
+  m_EditorClassIdentifier: 
+  rules:
+    BoardSize: 8
+    DiagonalMovement: 1
+    RowsPerSide: 3
+    FirstRow: 0
+    MenMoveSideways: 1
+    MenCaptureBackwards: 0
+    FlyingKings: 1
+    CaptureMandatory: 0
+    LongestCaptureMandatory: 1
+    CrownedMenContinueCapture: 0
+    MaxQuietPlies: 40

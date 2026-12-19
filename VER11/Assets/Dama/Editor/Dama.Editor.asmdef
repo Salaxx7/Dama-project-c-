@@ -1,0 +1,8 @@
+{
+    "name": "Dama.Editor",
+    "rootNamespace": "Dama.EditorTools",
+    "references": ["Dama"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "autoReferenced": true
+}
