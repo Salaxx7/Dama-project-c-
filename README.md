@@ -15,10 +15,9 @@ Toutes les règles vivent dans un **modèle C# pur**, indépendant d'Unity, couv
 2. [Prérequis et installation](#prérequis-et-installation)
 3. [Lancer une partie](#lancer-une-partie)
 4. [Règles implémentées](#règles-implémentées)
-5. [Jouer contre l'ordinateur](#jouer-contre-lordinateur)
-6. [Architecture du projet](#architecture-du-projet)
-7. [Tests](#tests)
-8. [Limites connues](#limites-connues)
+5. [Architecture du projet](#architecture-du-projet)
+6. [Tests](#tests)
+7. [Limites connues](#limites-connues)
 
 ---
 
@@ -57,7 +56,6 @@ Toutes les règles vivent dans un **modèle C# pur**, indépendant d'Unity, couv
 | Clic sur une autre pièce jouable | Change la sélection |
 | Bouton **Nouvelle partie** | Recommence une partie |
 
-**Notation des cases :** colonne `a`–`h`, ligne `1`–`8` (`a1` = coin bas-gauche). Un coup s'écrit `b3-b4`, une prise `a1xc3xe5`.
 
 ### Reconstruire le plateau dans la scène
 
@@ -95,16 +93,6 @@ Le preset par défaut est l'asset `Assets/Dama/Rules/MoroccanRules.asset` (class
 | `CrownedMenContinueCapture` | `false` | Un pion couronné en cours de prise continue-t-il à sauter comme dame ? |
 | `MaxQuietPlies` | `40` | Seuil de la partie nulle |
 
-## Jouer contre l'ordinateur
-
-L'ordinateur joue les **Noirs**. Il est désactivé dans la scène fournie.
-
-1. Dans la **Hierarchy**, sélectionner l'objet `DamaGame` (composant **Board View**).
-2. Cocher **Vs Computer**.
-3. Régler **Ai Depth** (1 à 6, défaut 4). Plus la profondeur est grande, plus l'ordinateur est fort et lent.
-
-Fonctionnement : negamax + alpha-bêta, approfondissement itératif avec limite de temps (1,5 s par coup),
-évaluation = matériel (pion 100 + 6 par rangée avancée, dame 300). La réflexion s'exécute dans un thread séparé : le jeu ne se fige pas.
 
 ## Architecture du projet
 
@@ -121,8 +109,8 @@ Assets/
 │   │   │   ├── MoveGenerator.cs  coups légaux, prises multiples
 │   │   │   ├── RuleSet.cs        règles configurables
 │   │   │   ├── Game.cs           tour, statut (victoire / nulle), annulation
-│   │   │   ├── MoveHistory.cs    pile des coups pour l'annulation
-│   │   │   └── AIPlayer.cs       ordinateur (negamax + alpha-bêta)
+│   │   │  
+│   │   │  
 │   │   └── View/             ← scripts Unity (MonoBehaviour)
 │   │       ├── BoardView.cs      clics, animations, interface, tour de l'IA
 │   │       ├── PieceView.cs      lien pion du modèle ↔ objet de la scène
